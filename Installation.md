@@ -7,3 +7,10 @@
 
 ### Install Redis
 - `apt-get install redis-server`
+
+### Create Database
+- `flask db upgrade`
+
+### Populate Database with Music Files
+- `flask shell`
+- `Album.create_db()`
