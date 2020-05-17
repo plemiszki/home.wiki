@@ -13,4 +13,4 @@
 
 ### Populate Database with Music Files
 - `flask shell`
-- `Album.create_db()`
+  - `Album.create_db()`
