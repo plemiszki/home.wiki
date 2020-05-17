@@ -14,3 +14,8 @@
 ### Populate Database with Music Files
 - `flask shell`
   - `Album.create_db()`
+
+### Disable Mouse Cursor
+- `sudo vi /etc/lightdm/lightdm.conf`
+  - find line with `xserver-command` option in `[Seat*]` section (there are two total, so be careful)
+  - change line to `xserver-command = X -nocursor`
