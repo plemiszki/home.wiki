@@ -15,6 +15,9 @@
 - `flask shell`
   - `Album.create_db()`
 
+### Screen Resolution
+This app is designed to be used with a 1366 x 768 resolution.
+
 ### Disable Mouse Cursor
 - `sudo vi /etc/lightdm/lightdm.conf`
   - find line with `xserver-command` option in `[Seat*]` section (there are two lines with this option, so be careful)
