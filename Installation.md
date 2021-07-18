@@ -8,13 +8,13 @@
 ### Install Redis
 - `apt-get install redis-server`
 
-### Add .env File
-- FLASK_APP=jarvis
-- FLASK_DEBUG=1
-- FLASK_ENV=production
-- MTA_API_KEY=(key)
-- MUSIC_DIRECTORY="../music"
-- X_TRAIN_WALK_TIME=(time in seconds)
+### Add .ENV File
+- `FLASK_APP=jarvis`
+- `FLASK_DEBUG=1`
+- `FLASK_ENV=production`
+- `MTA_API_KEY=(key)`
+- `MUSIC_DIRECTORY="../music"`
+- `X_TRAIN_WALK_TIME=(time in seconds)`
 
 ### Create Database
 - `flask db upgrade`
